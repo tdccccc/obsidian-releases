@@ -33465,5 +33465,12 @@
     "author": "ydhawesome",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Capture fleeting thoughts instantly. Each memo is a standalone file, displayed in a timeline view.",
     "repo": "ydhawesome/flash-memo"
+  },
+  {
+    "id": "arxiv-daily",
+    "name": "arXiv Daily",
+    "author": "Da-Chuan Tian",
+    "description": "Daily arXiv tracker that filters and summarizes papers via LLM into your vault.",
+    "repo": "tdccccc/arxiv-daily"
   }
 ]
