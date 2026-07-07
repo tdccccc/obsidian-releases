@@ -38078,5 +38078,12 @@
     "author": "emmet24",
     "description": "Embed OpenCode TUI in the Obsidian sidebar via a lightweight WebSocket bridge to WSL. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "emmet24/obsidian-opencode-wsl"
+  },
+  {
+    "id": "arxiv-daily",
+    "name": "arXiv Daily",
+    "author": "Da-Chuan Tian",
+    "description": "Daily arXiv paper tracker: LLM-filtered summaries, topic-organized daily reports, Dashboard with calendar/search/filters, PDF notes, and CLI support. Full scheduler with catch-up for missed days. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tdccccc/arxiv-daily"
   }
 ]
